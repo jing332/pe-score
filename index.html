@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="preconnect" href="https://fonts.bunny.net">
+  <link href="https://fonts.bunny.net/css?family=public-sans:400,500,600,700" rel="stylesheet" />
+  <title>大学生体测成绩计算器｜国家学生体质健康标准（2014）</title>
+  <meta name="description" content="输入身高体重、肺活量、50米、坐位体前屈、立定跳远、引体向上或仰卧起坐、1000米或800米，实时计算单项得分、标准分、附加分、总分和等级。">
+  <meta property="og:title" content="大学生体测成绩计算器">
+  <meta property="og:description" content="按《国家学生体质健康标准（2014年修订）》实时计算单项分、标准分、附加分、总分和等级。">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <style>html { background-color: #ffffff } html.dark { background-color: #18181b }</style>
+  <script>
+    (function () {
+      var mode = localStorage.getItem('vueuse-color-scheme') || 'auto'
+      var dark = mode === 'dark' || (mode === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches)
+      if (dark) {
+        document.documentElement.classList.add('dark')
+        document.querySelector('meta[name="theme-color"]').setAttribute('content', '#18181b')
+      }
+    })()
+  </script>
+</head>
+
+<body>
+  <div id="app" class="isolate"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
